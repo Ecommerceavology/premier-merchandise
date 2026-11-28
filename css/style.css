@@ -188,6 +188,7 @@ p {
     font-weight: 500;
     line-height: 1.4;
 }
+
 .contact:hover {
     text-decoration: underline;
 }
@@ -280,7 +281,7 @@ p {
     }
 
     .email-inner {
-        padding: 1.125rem 1.25rem 0.9375rem;
+        padding: 3.125rem 1.25rem 1.25rem;
     }
 
 
