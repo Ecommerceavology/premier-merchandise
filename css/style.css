@@ -137,6 +137,7 @@ p {
     max-width: 260px;
     justify-content: center;
     align-items: center;
+    gap: 5px;
     white-space: nowrap;
     transition: 0.2s all ease-in-out;
 }
@@ -146,7 +147,12 @@ p {
     background-color: #fff;
     color: #221e52 !important;
 }
-
+.reply-button:hover img {
+    filter: brightness(0) saturate(100%) invert(12%) sepia(22%) saturate(2545%) hue-rotate(210deg) brightness(85%) contrast(100%);
+}
+a.reply-button img {
+    max-width: 15px;
+}
 .reply-button span {
     font-size: 1rem;
     margin-right: 0.5rem;
